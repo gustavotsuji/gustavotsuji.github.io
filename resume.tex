@@ -1,182 +1,163 @@
 \documentclass[a4paper,10pt]{article}
 
-%A Few Useful Packages
+% Useful packages
 \usepackage{marvosym}
-\usepackage{fontspec}           %for loading fonts
-\usepackage{xunicode,xltxtra,url,parskip}   %other packages for formatting
+\usepackage{fontspec}
+\usepackage{xunicode,xltxtra,url,parskip}
 \RequirePackage{color,graphicx}
 \usepackage[usenames,dvipsnames]{xcolor}
-\usepackage[big]{layaureo}        %better formatting of the A4 page
-% an alternative to Layaureo can be ** \usepackage{fullpage} **
-\usepackage{supertabular}         %for Grades
-\usepackage{titlesec}         %custom \section
+\usepackage[big]{layaureo}
+\usepackage{supertabular}
+\usepackage{titlesec}
 
-%Setup hyperref package, and colours for links
+% Hyperlinks and colors
 \usepackage{hyperref}
 \definecolor{linkcolour}{rgb}{0,0.2,0.6}
-\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour, linkcolor=linkcolour}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
 
-%FONTS
+% Fonts
 \defaultfontfeatures{Mapping=tex-text}
-%\setmainfont[SmallCapsFont = Fontin SmallCaps]{Fontin}
-%%% modified for Karol Kozioł for ShareLaTeX use
 
-%CV Sections inspired by: 
-%http://stefano.italians.nl/archives/26
+% Section formatting
 \titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
 \titlespacing{\section}{0pt}{3pt}{3pt}
-%Tweak a bit the top margin
-%\addtolength{\voffset}{-1.3cm}
 
-%Italian hyphenation for the word: ''corporations''
-\hyphenation{im-pre-se}
-
-%-------------WATERMARK TEST [**not part of a CV**]---------------
 \usepackage[absolute]{textpos}
-
 \setlength{\TPHorizModule}{30mm}
 \setlength{\TPVertModule}{\TPHorizModule}
 \textblockorigin{2mm}{0.65\paperheight}
 \setlength{\parindent}{0pt}
 
-%--------------------BEGIN DOCUMENT----------------------
 \begin{document}
+\pagestyle{empty}
 
-%WATERMARK TEST [**not part of a CV**]---------------
-%\font\wm=''Baskerville:color=787878'' at 8pt
-%\font\wmweb=''Baskerville:color=FF1493'' at 8pt
-%{\wm 
-% \begin{textblock}{1}(0,0)
-%   \rotatebox{-90}{\parbox{500mm}{
-%     Typeset by Alessandro Plasmati with \XeTeX\  \today\ for 
-%     {\wmweb \href{http://www.aleplasmati.comuv.com}{aleplasmati.comuv.com}}
-%   }
-% }
-% \end{textblock}
-%}
-
-\pagestyle{empty} % non-numbered pages
-
-\font\fb=''[cmr10]'' %for use with \LaTeX command
-
-%--------------------TITLE-------------
+% Name
 \par{\centering
-    {\Huge Gustavo Kendi \textsc{Tsuji}
-  }\bigskip\par}
+    {\Huge Gustavo Kendi \textsc{Tsuji}}
+  \bigskip\par}
 
-%--------------------SECTIONS-----------------------------------
-%Section: Personal Data
-\section{Personal Data}
-
+% Personal information
+\section{Personal Information}
 \begin{tabular}{rl}
-  \textsc{About me:}   & 34 years old and engaged. I am looking for a place where I can keep learning \\
-    &new technologies, modern stacks and Data Science.\\
-    \textsc{Address:}   & 199 Prof. Gioia Martin, Apt 43A, 05632020, São Paulo, São Paulo, Brazil \\
-    \textsc{Phone:}     & +55 (11)99416-8215\\
-    \textsc{email:}     & \href{mailto:gustavokt@gmail.com}{gustavokt@gmail.com}
+  \textsc{Profile:} & 41 years old, married, and a father. Looking for an opportunity to continue learning new technologies, modern tech stacks, and Artificial Intelligence.\\
+  \textsc{Phone:} & +55 (11) 99416-8215\\
+  \textsc{Email:} & \href{mailto:gustavokt@gmail.com}{gustavokt@gmail.com} \\
+  \textsc{LinkedIn:} & \href{https://linkedin.com/in/gustavo-tsuji-7100462b}{linkedin.com/in/gustavo-tsuji-7100462b}
 \end{tabular}
 
-%Section: Work Experience at the top
-
-\section{Work Experience}
-\begin{tabular}{r|p{11cm}}
- \textsc{ } & Java/Javascript Backend Developer at \textsc{PagueMob} \\\textsc{Mar 2018}&\emph{ Software house }\\&\footnotesize{
-   
-  Worked with two teams, one in Brazil and another in Mexico \newline
-  Created BI reports to micro finance platform called Boomcredit \newline
-  Aided to implement credit risk assessment flow \newline
-\textbf{Technologies used:} Javascript, Node, MySQL, Java, Spring Boot, Spring State Machine\newline
-\textbf{Services used:} AWS (S3, RDS, Lambda, Steps Functions), Maxmind, Nubarium, Iovation }\\\multicolumn{2}{c}{} \\
-
- \textsc{ Mar 2018 } & Tech Leader at \textsc{Modclima} \\\textsc{Sep 2017}&\emph{Agrotech startup }\\&\footnotesize{
-  Implanted a serverless architecture to scale the dashboard project\newline
-  Reprojected the database schema\newline
-  Aided to implant agile culture and responsible to organize backlog with CEO\newline
-\textbf{Technologies used:} Javascript, Node, MySQL, Postgres, Postgis, ReactJS\newline
-\textbf{Services used:} AWS (EC2, S3, RDS, Lambda, Steps Functions)}\\\multicolumn{2}{c}{} \\
-
- \textsc{Jul 2017} & Senior Backend Developer at \textsc{Mercado Livre} \\\textsc{Aug 2016}&\emph{Argentinian leader at online commerce }\\&\footnotesize{
-  Worked with two teams, one in Brazil and another in Argentina\newline
-  Supported Mercado Livre internal job processes and some integration scripts\newline
-  Executed massive database migrations with Golden Gate\newline
-\textbf{Technologies used:} Java, Groovy, Python, Oracle, MySQL, Redis\newline
-\textbf{Services used:} AWS (EC2, S3, Redshift)}\\\multicolumn{2}{c}{} \\
-
- \textsc{Aug 2016} & Senior Fullstack Developer at \textsc{B2W} \\\textsc{Apr 2015}&\emph{Brazilian leader at online commerce }\\&\footnotesize{
-  Supported Site Blindado portal, back office web system and some integration scripts\newline
-  Developed a new version to back office system\newline
-    Introduced agile concepts to developers such as tests with coverage, good coding practices and conventions as CI environment to our projects\newline 
-	Built a project using (ELK) to improve application monitoring\newline
-    Processed logs in EMR\newline    
-\textbf{Technologies used:} Python/Django, DRF, AngularJS 1.5, Gulp, Sass, unittest, selenium, pylint, cobertura, JQuery, Kibana, Logstash, ElasticSearch, Jenkins, Gitflow, Git, MySql, Postgres\newline
-\textbf{Services used:} AWS (EC2, S3, Route53, EMR, RDS, DynamoDB, SQS, SES),SendGrid, Mailchimp Mandrill}\\\multicolumn{2}{c}{} \\
- 
- \end{tabular}
- 
-
+% Relevant work experience
+\section{Relevant Work Experience}
 \begin{tabular}{r|p{11cm}}
 
-\textsc{Apr 2015}  & .NET Fullstack Developer at \textsc{FIA} \\
-\textsc{Sep 2014}&\emph{Consultant}\\&\footnotesize{
-Implement some features to government projects\newline
-\textbf{Technologies used:} .NET 4.5
- }\\\multicolumn{2}{c}{} \\
+\textsc{Jan 2024} & Software Engineer at \textsc{OLX Brazil} \\
+\textsc{Present} & \emph{Online classifieds platform} \\
+&\footnotesize{
+  Developed the backend for Google Reviews integration, contributing to a 15\% increase in click-through rate (CTR) and a 25\% increase in conversion rate \newline
+  Led the technical planning and backend implementation of a vehicle inspection badge feature, accelerating delivery and increasing team autonomy \newline
+  Integrated lead-temperature signals generated by OLX models based on ad views, prices, and other indicators \newline
+  Reduced infrastructure costs by migrating workloads to AWS Graviton, achieving approximately 60\% savings in compute costs \newline
+  Migrated from Redis to Valkey, reducing daily cache costs from US\$67 to US\$19 and saving approximately US\$1,440 per month \newline
+  Optimized autoscaling, reducing a service's daily operating costs by 11\% \newline
+  Upgraded and resized databases with zero downtime using Blue/Green Deployments \newline
+  Developed an archiving strategy for ads that had not been accessed for at least two years, using Amazon S3 Glacier to reduce the active data footprint and storage costs \newline
+  Led the upgrade to Node.js 22 across the integrations ecosystem, reducing security vulnerabilities and technical debt \newline
+  Worked on CRM integrations for the Autos and Real Estate business units and built dashboards to monitor ad-import processing times \newline
+  Shared technical knowledge and supported other developers with quality practices, PostgreSQL partitioning, and Blue/Green Deployments \newline
+\textbf{Technologies:} JavaScript, TypeScript, Node.js, NestJS, PostgreSQL, Redis, Valkey, Kafka, DocumentDB \newline
+\textbf{Services and tools:} AWS (S3, SQS, SNS, RDS, Graviton, S3 Glacier), Kubernetes, Prometheus, and Grafana
+}\\\multicolumn{2}{c}{} \\
 
-	
-\textsc{Jul 2014} & Java Fullstack Developer at \textsc{Airu} \\\textsc{Jun 2013}&\emph{Rocket Internet Marketplace Startup}\\&\footnotesize{ 
-    Supported Airu site\newline
-    Worked with marketing team improving SEO, creating tags at sendgrid to a better email marketing tracking, integrating third-party services to monitor sales\newline
-    Responsible for bug tracking\newline
-    Migrate data from zendesk to salesforce using rest API\newline
-\textbf{Technologies used:} JavaEE, Spring, Hibernate, Solr, Stripes, Postgres, Git\newline
-\textbf{Services used:} Salesforce, Zendesk, MOIP
- }\\\multicolumn{2}{c}{} \\
+\textsc{} & Tech Lead at \textsc{Nova Escola} \\
+\textsc{Jul 2021} & \emph{Education} \\
+&\footnotesize{
+  Created a script to import Google Docs content into a MySQL database \newline
+  Supervised junior and mid-level developers and supported development activities, including one-on-one meetings, Individual Development Plans (IDPs), and sprint ceremonies \newline
+  Created documentation from audio transcriptions using OpenAI Whisper, refined the text with ChatGPT, and organized the content in Notion \newline
+\textbf{Technologies:} JavaScript, Node.js, TypeORM, NestJS \newline
+\textbf{Services and tools:} AWS (S3, RDS, IAM, ECS), Algolia
+}\\\multicolumn{2}{c}{} \\
 
-\textsc{June 2013} & Tech Leader at \textsc{InfoXYZ} \\\textsc{Dec 2011}&\emph{Software}\\&\footnotesize{  
-Coordinated and developed OtecWeb and Ninive\newline
-\textbf{Technologies used:} JavaEE, Spring, Hibernate, MySQL, SenchaJS, Git
- }\\\multicolumn{2}{c}{} \\
+\textsc{Jul 2021} & TypeScript Tech Lead at \textsc{Coteminas} \\
+\textsc{Sep 2019} & \emph{Home textiles and decor retailer} \\
+&\footnotesize{
+  Implemented backend purchase order functionality \newline
+  Built microservices with NestJS and unit tests to replace legacy systems \newline
+  Reduced system latency using profiling tools and query analyzers \newline
+  Monitored service health using AWS CloudWatch and Grafana dashboards \newline
+  Created reports from access logs using AWS Athena to identify performance issues \newline
+  Configured the e-commerce environment to handle 150,000 requests per minute during Black Friday \newline
+  Developed business-metric tracking using CloudWatch and Grafana \newline
+\textbf{Technologies:} JavaScript, Node.js, PostgreSQL, Kubernetes, Docker, Grafana \newline
+\textbf{Services and tools:} AWS (S3, RDS, CloudFront, EKS, ECR, Lambda, Athena, ElastiCache, Elasticsearch, CloudWatch)
+}\\\multicolumn{2}{c}{} \\
 
-\textsc{Dec 2011} & Java Fullstack Developer at \textsc{Techne} \\\textsc{Nov 2009}&\emph{Software}\\&\footnotesize{  Supported Cronos framework\newline
-\textbf{Technologies used:} JavaEE, ExtJS, SQL Server, Oracle, Jmeter, Junit, Subversion
- }\\\multicolumn{2}{c}{} \\
-
-\textsc{Nov 2009} & Java Fullstack Developer at \textsc{Fujitsu do Brasil}\\
-\textsc{Apr 2009}&\emph{Consultant}\\&\footnotesize{  
-	Supported Tokio Marine backoffice web application\newline
-\textbf{Technologies used:} JavaEE, JSP, Struts 1.x, EJB 3.0, Dojo, Maven2, Apache Ant, Oracle, Selenium Subversion
 \end{tabular}
 
-%Section: Education
+\begin{tabular}{r|p{11cm}}
+
+\textsc{Sep 2019} & Java/JavaScript Backend Developer at \textsc{PagueMob} \\
+\textsc{Mar 2018} & \emph{Software house} \\
+&\footnotesize{
+  Worked with two teams: eight developers in Brazil and a support team in Mexico \newline
+  Created business intelligence (BI) reports for the Boomcredit microfinance platform \newline
+  Assisted with implementing the credit risk assessment workflow \newline
+\textbf{Technologies:} JavaScript, Node.js, MySQL, Java, Spring Boot \newline
+\textbf{Services and tools:} AWS (S3, RDS, Lambda, Step Functions), MaxMind, Nubarium
+}\\\multicolumn{2}{c}{} \\
+
+\textsc{Mar 2018} & Tech Lead at \textsc{Modclima} \\
+\textsc{Sep 2017} & \emph{AgTech startup} \\
+&\footnotesize{
+  Implemented a serverless architecture for a scalable dashboard project \newline
+  Redesigned the database schema \newline
+  Helped establish an agile culture and organized the backlog with the CEO \newline
+\textbf{Technologies:} JavaScript, Node.js, MySQL, PostgreSQL, PostGIS, ReactJS \newline
+\textbf{Services and tools:} AWS (EC2, S3, RDS, Lambda, Step Functions)
+}\\\multicolumn{2}{c}{} \\
+
+\textsc{Jul 2017} & Senior Backend Developer at \textsc{Mercado Livre} \\
+\textsc{Aug 2016} & \emph{Leading Argentine e-commerce company} \\
+&\footnotesize{
+  Worked with two teams, one in Brazil and another in Argentina \newline
+  Supported internal job processes and integration scripts at Mercado Livre \newline
+  Executed large-scale database migrations using Oracle GoldenGate \newline
+\textbf{Technologies:} Java, Groovy, Python, Oracle, MySQL, Redis \newline
+\textbf{Services and tools:} AWS (EC2, S3, Redshift)
+}\\\multicolumn{2}{c}{} \\
+
+\textsc{Aug 2016} & Senior Full-Stack Developer at \textsc{B2W} \\
+\textsc{Apr 2015} & \emph{Leading Brazilian e-commerce company} \\
+&\footnotesize{
+  Supported the Site Blindado portal, the back-office web system, and integration scripts \newline
+  Developed a new version of the back-office system \newline
+  Introduced agile practices, including test coverage, coding standards, and continuous integration (CI) environments \newline
+  Implemented an ELK stack to improve application monitoring \newline
+  Processed logs using Amazon EMR \newline
+\textbf{Technologies:} Python, Django, Django REST Framework (DRF), AngularJS 1.5, Gulp, Sass, unittest, Selenium, Pylint, Cobertura, jQuery, Kibana, Logstash, Elasticsearch, Jenkins, Gitflow, Git, MySQL, PostgreSQL \newline
+\textbf{Services and tools:} AWS (EC2, S3, Route 53, EMR, RDS, DynamoDB, SQS, SES), SendGrid, Mailchimp, Mandrill
+}\\\multicolumn{2}{c}{} \\
+
+\textsc{} & For more details, please visit my LinkedIn profile. \\
+
+\end{tabular}
+
+% Education
 \section{Education}
-\begin{tabular}{rl} 
- \textsc{Dec} 2016 & Bacharelor in \textsc{Administration}, \textbf{University of São Paulo}\\
-\textsc{Feb} 2012&Thesis: ``Segmentação e classificação de Big Data'' | \small Advisor: Alessandra \textsc{Montini}\\\\
-\textsc{Dec} 2008& Bacharelor in \textsc{Science Computer}, \textbf{University of São Paulo}\\
-\textsc{Feb} 2003& Thesis: ``Integrando recuperação de informação em banco de dados com \\
-& Hibernate Search'' | \small Advisor: João Eduardo \textsc{Ferreira}\\
-\end{tabular}
-
-%Section: Scholarships and additional info
-\section{Scholarships and Certificates}
 \begin{tabular}{rl}
- \textsc{Nov} 2012 & JSF2 and JPA2 for Web Applications\\
-\textsc{Sep} 2012 & ASP.NET MVC\\
-\textsc{Oct} 2012 & Persisting with JPA and Hibernate\\
+\textsc{Dec 2016} & Bachelor's Degree in \textsc{Business Administration}, \textbf{University of São Paulo} \\
+\textsc{Feb 2012} & Thesis: ``Big Data Segmentation and Classification'' | \small Advisor: Alessandra \textsc{Montini} \\\\
+\textsc{Dec 2008} & Bachelor's Degree in \textsc{Computer Science}, \textbf{University of São Paulo} \\
+\textsc{Feb 2003} & Thesis: ``Integrating Information Retrieval into Databases with \\
+& Hibernate Search'' | \small Advisor: João Eduardo \textsc{Ferreira} \\
 \end{tabular}
 
-%Section: Languages
+% Languages
 \section{Languages}
 \begin{tabular}{rl}
- \textsc{Portuguese:}&Native\\
-\textsc{English:}&Advanced\\
-\textsc{Spanish:}&Intermediate\\
-\textsc{Japanese:}&Intermediate\\
+\textsc{Portuguese:} & Native \\
+\textsc{English:} & Advanced \\
+\textsc{Spanish:} & Intermediate \\
+\textsc{Japanese:} & Intermediate \\
 \end{tabular}
-
-%\newpage
-%\hypertarget{gmat}{\textsc{Gmat}\setmainfont{LMRoman10 Regular}\textregistered\setmainfont[SmallCapsFont=Fontin-SmallCaps]{Fontin-Regular}}
-
-%\XeTeXpdffile ''GMAT.pdf'' page 1 scaled 800
 
 \end{document}
